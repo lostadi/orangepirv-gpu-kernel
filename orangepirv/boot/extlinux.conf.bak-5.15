@@ -1,0 +1,5 @@
+label Orange Pi
+  kernel /Image
+  initrd /uInitrd
+  fdt /dtb/starfive/jh7110-orangepi-rv.dtb
+  append root=UUID=225a41eb-9f49-4a7e-8aff-430018686f00 console=tty0 console=ttyS0,115200 earlycon rootwait 

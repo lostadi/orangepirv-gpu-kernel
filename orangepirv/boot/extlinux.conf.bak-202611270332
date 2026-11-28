@@ -1,0 +1,18 @@
+timeout 30
+default old-515
+
+label gpu
+  kernel /Image
+  fdt /dtb/starfive/jh7110-orangepi-rv.dtb
+  append root=UUID=225a41eb-9f49-4a7e-8aff-430018686f00 console=tty0 console=ttyS0,115200 earlycon rootwait
+
+label old-515
+  kernel /Image.bak-5.15
+  initrd /uInitrd.bak-5.15
+  fdt /dtb/starfive/jh7110-orangepi-rv.dtb.bak-5.15
+  append root=UUID=225a41eb-9f49-4a7e-8aff-430018686f00 console=tty0 console=ttyS0,115200 earlycon rootwait nvme_core.default_ps_max_latency_us=0
+
+label gpubisect
+  kernel /Image
+  fdt /dtb/starfive/jh7110-orangepi-rv.dtb.bak-5.15
+  append root=UUID=225a41eb-9f49-4a7e-8aff-430018686f00 console=tty0 console=ttyS0,115200 earlycon rootwait
