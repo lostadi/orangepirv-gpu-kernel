@@ -74,3 +74,10 @@
 &pwmdac {
 	status = "okay";
 };
+
+&led_status_power {
+	label = "ack";
+	color = <LED_COLOR_ID_GREEN>;
+	function = LED_FUNCTION_HEARTBEAT;
+	linux,default-trigger = "heartbeat";
+};
