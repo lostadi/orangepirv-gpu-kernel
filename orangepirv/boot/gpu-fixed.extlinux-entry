@@ -1,0 +1,5 @@
+
+label gpu-fixed
+  kernel /Image-7.3-opirv1
+  fdt /dtb/starfive/jh7110-orangepi-rv.dtb-7.3-opirv1
+  append root=PARTUUID=651aef95-5ffe-fd49-9a57-afce5d8676fa rootfstype=ext4 rootwait console=tty0 console=ttyS0,115200 earlycon random.trust_bootloader=on random.trust_cpu=on nvme_core.default_ps_max_latency_us=0
